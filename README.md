@@ -1,2 +1,2 @@
 # GanAgent
-Gan Zhong Xue
+干中学大法，主推知行合一
